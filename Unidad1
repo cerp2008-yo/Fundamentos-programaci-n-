@@ -1,1 +1,130 @@
-
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyMzdSxB0n91xxY8RRDm7xFE",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/cerp2008-yo/Fundamentos-programaci-n-/blob/main/Unidad1\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 1,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "zngNKHmot8ia",
+        "outputId": "ab3f07db-7a2c-4067-a184-891d13ab36e5"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "70 es igual que 70\n"
+          ]
+        }
+      ],
+      "source": [
+        "variable1 = 70\n",
+        "variable2 = 70\n",
+        "if variable1 > variable2:\n",
+        "  print(variable1, \"es mayor que\", variable2)\n",
+        "elif variable1 == variable2:\n",
+        "  print(variable1, \"es igual que\", variable2)\n",
+        "else:\n",
+        "  print(variable2, \"es mayor que\", variable1)"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "edad = int(input(\"dame tu edad\"))\n",
+        "if edad <= 10:\n",
+        "  print(\"eres un niño\")\n",
+        "elif edad <= 18:\n",
+        "  print(\"eres un adolescente\")\n",
+        "elif edad <= 30:\n",
+        "  print(\"eres un adulto joven\")\n",
+        "elif edad <= 65:\n",
+        "  print(\"eres un adulto\")\n",
+        "elif edad <= 85:\n",
+        "  print(\"eres un adulto mayor\")\n",
+        "\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "KJf4ysxGv12f",
+        "outputId": "1f301cbb-90b9-40ea-90e1-076cbed5d571"
+      },
+      "execution_count": 2,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "dame tu edad18\n",
+            "eres un adolescente\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "edad = int(input(\"dame tu edad\"))\n",
+        "if edad >= 85:\n",
+        "  print(\"eres un anciano\")\n",
+        "elif edad >= 65:\n",
+        "  print(\"eres un adulto mayor\")\n",
+        "elif edad >= 30:\n",
+        "  print(\"eres un adulto joven\")\n",
+        "elif edad >= 18:\n",
+        "  print(\"eres un adolecente\")\n",
+        "elif edad >= 10:\n",
+        "  print(\"eres un niño\")\n",
+        "\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "x6Yq2HC2vNKP",
+        "outputId": "f753ceb1-4677-4c9e-fb4d-fbb241dd6752"
+      },
+      "execution_count": 9,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "dame tu edad78\n",
+            "eres un adulto mayor\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
